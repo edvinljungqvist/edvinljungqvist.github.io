@@ -64,7 +64,7 @@ export default [
     {
         key: "balloonBlasters",
         image: "balloon-blasters.png",
-        link: "https://scalargames.com",
+        link: "#",
         category: "minecraft",
         technologies: [
             "MCFunction"
@@ -73,7 +73,7 @@ export default [
     {
         key: "salmonSays",
         image: "salmon-says.png",
-        link: "https://scalargames.com",
+        link: "#",
         category: "minecraft",
         technologies: [
             "MCFunction"
@@ -82,7 +82,16 @@ export default [
     {
         key: "advancedNpc",
         image: "advanced-npc.png",
-        link: "https://github.com/EdvinLjungqvist/advanced_npc",
+        link: "#",
+        category: "minecraft",
+        technologies: [
+            "MCFunction"
+        ]
+    },
+    {
+        key: "secretRecipe",
+        image: "secret-recipe.png",
+        link: "#",
         category: "minecraft",
         technologies: [
             "MCFunction"

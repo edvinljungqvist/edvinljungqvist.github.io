@@ -26,7 +26,7 @@
         "/home": {
             "_title": "Home | {{name}}",
             "about": {
-                "location": "Stockholm, Sweden",
+                "location": "Sweden",
                 "description": "I am a {{age}}-year-old full-stack developer with {{experience}} years of experience. I enjoy building clean, efficient, and user-friendly applications."
             },
             "skills": {
@@ -99,6 +99,10 @@
                     "advancedNpc": {
                         "title": "Advanced NPC",
                         "description": "A Minecraft NPC datapack"
+                    },
+                    "secretRecipe": {
+                        "title": "Secret Recipe",
+                        "description": "An adventure map in vanilla Minecraft"
                     }
                 },
                 "button": "Show {{count}} more"

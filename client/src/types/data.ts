@@ -4,8 +4,6 @@ export type Me = {
     experience: number;
     socials: {
         github: string;
-        instagram: string;
-        linkedin: string;
         discord: string;
     };
     mail: string;

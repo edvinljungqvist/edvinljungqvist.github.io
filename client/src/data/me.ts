@@ -6,8 +6,6 @@ export default {
     experience: 6,
     socials: {
         github: "edvinljungqvist",
-        instagram: "edvin.ljungqvist",
-        linkedin: "edvin-ljungqvist-02603630b",
         discord: "ljungandev"
     },
     mail: "edvin.ljungan@gmail.com"

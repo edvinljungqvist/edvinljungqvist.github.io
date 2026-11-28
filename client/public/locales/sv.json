@@ -26,7 +26,7 @@
         "/home": {
             "_title": "Hem | {{name}}",
             "about": {
-                "location": "Stockholm, Sverige",
+                "location": "Sverige",
                 "description": "Jag är en {{age}}-årig fullstackutvecklare med {{experience}} års erfarenhet. Jag gillar att bygga välstrukturerade, effektiva och användarvänliga applikationer."
             },
             "skills": {
@@ -78,7 +78,7 @@
                     },
                     "magnetism": {
                         "title": "Magnetism",
-                        "description": "En 2D äventyrsnmapp i vanilla Minecraft"
+                        "description": "En 2D äventyrskarta i vanilla Minecraft"
                     },
                     "othello": {
                         "title": "Othello",
@@ -99,6 +99,10 @@
                     "advancedNpc": {
                         "title": "Advanced NPC",
                         "description": "Ett Minecraft NPC datapack"
+                    },
+                    "secretRecipe": {
+                        "title": "Secret Recipe",
+                        "description": "En äventyrskarta i vanilla Minecraft"
                     }
                 },
                 "button": "Visa {{count}} till"
